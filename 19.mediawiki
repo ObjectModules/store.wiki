@@ -12,7 +12,7 @@
       <th>[[18#Manuscript|:arrow_backward:]] [[18#Manuscript|Prev]]</th>
       <th>[[0#Manuscript|:repeat:]] [[0#Manuscript|Base]]</th>
       <th>[[20#Manuscript|Next]] [[20#Manuscript|:arrow_forward:]]</th>
-      <th>[[29#Manuscript|Last]] [[29#Manuscript|:fast_forward:]]</th>
+      <th>[[165#Manuscript|Last]] [[165#Manuscript|:fast_forward:]]</th>
       <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
       <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
     </tr>
@@ -70,7 +70,7 @@ __TOC__
       <th>[[18#Manuscript|:arrow_backward:]] [[18#Manuscript|Prev]]</th>
       <th>[[0#Manuscript|:repeat:]] [[0#Manuscript|Base]]</th>
       <th>[[20#Manuscript|Next]] [[20#Manuscript|:arrow_forward:]]</th>
-      <th>[[29#Manuscript|Last]] [[29#Manuscript|:fast_forward:]]</th>
+      <th>[[165#Manuscript|Last]] [[165#Manuscript|:fast_forward:]]</th>
       <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
       <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
     </tr>
