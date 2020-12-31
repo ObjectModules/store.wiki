@@ -25,7 +25,7 @@ __TOC__
 
 ==Skema==
 
-[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/flowchart/wiki/%23#Branching]]
+[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
 
 [[Struktur#Skema|<img src=https://user-images.githubusercontent.com/36441664/103138510-efe36d80-4705-11eb-8057-61c68198acfe.png>]]
 
